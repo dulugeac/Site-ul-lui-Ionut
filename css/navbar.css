@@ -1,0 +1,231 @@
+/* ============================================================
+   navbar.css — Navbar fix, scroll behavior, mobile menu
+   Site-ul lui Ionuț · Broker de Asigurări
+   ============================================================ */
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  transition: background-color 0.5s ease, box-shadow 0.5s ease;
+}
+
+/* Stare transparentă (deasupra hero-ului) */
+#navbar.nav-transparent {
+  background-color: transparent;
+}
+
+/* Stare scrollată — fundal alb + umbră */
+#navbar.scrolled {
+  background-color: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Inner wrapper ────────────────────────────────────────── */
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+/* ── Logo ─────────────────────────────────────────────────── */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.nav-logo-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.5rem;
+  background-color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--primary);
+}
+
+.nav-logo-icon svg {
+  width: 22px;
+  height: 22px;
+  stroke: var(--primary);
+}
+
+.nav-logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-logo-name {
+  font-family: var(--font-heading);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  transition: color var(--transition-fast);
+  line-height: 1.2;
+}
+
+.nav-logo-tagline {
+  font-family: var(--font-body);
+  font-size: 0.625rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: color var(--transition-fast);
+  line-height: 1;
+}
+
+/* Logo colors: transparent nav */
+#navbar.nav-transparent .nav-logo-name  { color: #fff; }
+#navbar.nav-transparent .nav-logo-tagline { color: rgba(255,255,255,0.65); }
+
+/* Logo colors: scrolled nav */
+#navbar.scrolled .nav-logo-name    { color: var(--primary); }
+#navbar.scrolled .nav-logo-tagline { color: var(--muted-foreground); }
+
+/* ── Desktop Links ────────────────────────────────────────── */
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .nav-links { display: flex; }
+}
+
+.nav-link {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+  padding: 0.25rem 0;
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transition: transform var(--transition-fast);
+}
+
+.nav-link:hover::after { transform: scaleX(1); }
+
+#navbar.nav-transparent .nav-link { color: rgba(255,255,255,0.88); }
+#navbar.nav-transparent .nav-link:hover { color: #fff; }
+
+#navbar.scrolled .nav-link { color: var(--foreground); }
+#navbar.scrolled .nav-link:hover { color: var(--accent); }
+
+/* ── CTA Button în navbar ─────────────────────────────────── */
+.nav-cta {
+  display: none;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1.25rem;
+  background-color: var(--accent);
+  color: var(--primary);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+  white-space: nowrap;
+}
+
+.nav-cta svg { width: 16px; height: 16px; stroke: var(--primary); }
+
+.nav-cta:hover {
+  background-color: hsl(45, 70%, 48%);
+  transform: translateY(-1px);
+}
+
+@media (min-width: 768px) {
+  .nav-cta { display: inline-flex; }
+}
+
+/* ── Hamburger button ─────────────────────────────────────── */
+#menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+#menu-btn svg { width: 24px; height: 24px; }
+
+#navbar.nav-transparent #menu-btn svg { stroke: white; }
+#navbar.scrolled #menu-btn svg         { stroke: var(--foreground); }
+
+@media (min-width: 768px) {
+  #menu-btn { display: none; }
+}
+
+/* ── Mobile Menu ──────────────────────────────────────────── */
+#mobile-menu {
+  display: none;
+  overflow: hidden;
+  background-color: rgba(255,255,255,0.98);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border);
+}
+
+#mobile-menu.open {
+  display: block;
+}
+
+.mobile-menu-inner {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mobile-nav-link {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--foreground);
+  padding: 0.625rem 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+  border-bottom: 1px solid var(--border);
+}
+
+.mobile-nav-link:last-of-type { border-bottom: none; }
+.mobile-nav-link:hover { color: var(--accent); }
+
+.mobile-cta {
+  margin-top: 1rem;
+  width: 100%;
+  justify-content: center;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+}

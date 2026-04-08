@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Site-ul lui Ionuț — Broker de asigurări autorizat ASF. Asigurări auto, imobiliare, sănătate, viață, business și călătorie. Peste 15 ani experiență în România." />
+  <title>Site-ul lui Ionuț — Broker de Asigurări</title>
+
+  <!-- ── CSS ─────────────────────────────────────────────── -->
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/index.css" />
+  <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/partners.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+
+  <!-- ── Lucide Icons CDN ────────────────────────────────── -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════════════ -->
+  <nav id="navbar" class="nav-transparent" role="navigation" aria-label="Navigare principală">
+    <div class="container">
+      <div class="nav-inner">
+
+        <!-- Logo -->
+        <a class="nav-logo" data-scroll-to="#acasa" href="#acasa" aria-label="Site-ul lui Ionuț — Pagina principală">
+          <div class="nav-logo-icon">
+            <i data-lucide="shield"></i>
+          </div>
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">Site-ul lui Ionuț</span>
+            <span class="nav-logo-tagline">Broker de Asigurări</span>
+          </div>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="nav-links" role="list">
+          <button class="nav-link" data-scroll-to="#acasa" role="listitem">Acasă</button>
+          <button class="nav-link" data-scroll-to="#servicii" role="listitem">Servicii</button>
+          <button class="nav-link" data-scroll-to="#despre" role="listitem">Despre Noi</button>
+          <button class="nav-link" data-scroll-to="#contact" role="listitem">Contact</button>
+          <button class="nav-cta" data-scroll-to="#contact" aria-label="Solicită o ofertă">
+            <i data-lucide="phone"></i>
+            Solicită Ofertă
+          </button>
+        </div>
+
+        <!-- Hamburger Button (mobil) -->
+        <button id="menu-btn" aria-label="Deschide meniul" aria-expanded="false" aria-controls="mobile-menu">
+          <i data-lucide="menu" id="icon-menu"></i>
+          <i data-lucide="x"    id="icon-close" style="display:none;"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" role="dialog" aria-label="Meniu mobil">
+      <div class="mobile-menu-inner">
+        <button class="mobile-nav-link" data-scroll-to="#acasa">Acasă</button>
+        <button class="mobile-nav-link" data-scroll-to="#servicii">Servicii</button>
+        <button class="mobile-nav-link" data-scroll-to="#despre">Despre Noi</button>
+        <button class="mobile-nav-link" data-scroll-to="#contact">Contact</button>
+        <button class="btn-primary mobile-cta" data-scroll-to="#contact">
+          <i data-lucide="phone"></i>
+          Solicită Ofertă
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO — #acasa
+  ═══════════════════════════════════════════════════════ -->
+  <section id="acasa" aria-label="Pagina principală">
+
+    <!-- Background -->
+    <div class="hero-bg">
+      <img
+        src="assets/images/hero.jpg"
+        alt="Sediul Site-ul lui Ionuț — Broker de Asigurări"
+        onerror="this.parentElement.classList.add('hero-bg-fallback'); this.style.display='none';"
+      />
+      <div class="hero-overlay-h"></div>
+      <div class="hero-overlay-v"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <div class="container">
+        <div class="hero-content-inner">
+
+          <!-- Badge -->
+          <div class="hero-badge" data-animate>
+            <i data-lucide="star"></i>
+            <span>Broker Autorizat ASF</span>
+          </div>
+
+          <!-- Titlu -->
+          <h1 class="hero-title" data-animate data-delay="100">
+            Protecția ta<br />
+            <span class="hero-accent">este prioritatea</span><br />
+            noastră.
+          </h1>
+
+          <!-- Subtitlu -->
+          <p class="hero-desc" data-animate data-delay="200">
+            Oferim soluții complete de asigurare pentru tine, familia ta și afacerea ta.
+            Cu experiență de peste 15 ani pe piața de asigurări din România.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-cta-group" data-animate data-delay="300">
+            <button class="btn-primary" data-scroll-to="#servicii">
+              Descoperă Serviciile
+              <i data-lucide="arrow-right"></i>
+            </button>
+            <button class="btn-outline" data-scroll-to="#contact">
+              Contactează-ne
+            </button>
+          </div>
+
+          <!-- Statistici -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-icon"><i data-lucide="users"></i></div>
+              <div>
+                <p class="stat-value">5.000+</p>
+                <p class="stat-label">Clienți Mulțumiți</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon"><i data-lucide="shield-check"></i></div>
+              <div>
+                <p class="stat-value">15+</p>
+                <p class="stat-label">Ani Experiență</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon"><i data-lucide="star"></i></div>
+              <div>
+                <p class="stat-value">20+</p>
+                <p class="stat-label">Parteneri Asiguratori</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       SERVICII — #servicii
+  ═══════════════════════════════════════════════════════ -->
+  <section id="servicii" class="section-padding" aria-label="Servicii de asigurare">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="services-header" data-animate>
+        <span class="section-label">Ce Oferim</span>
+        <h2 class="section-title">Serviciile Noastre</h2>
+        <p class="section-desc" style="margin-top:.75rem;">
+          Oferim o gamă completă de produse de asigurare, adaptate nevoilor tale,
+          cu cele mai bune oferte de pe piață.
+        </p>
+      </div>
+
+      <!-- Grid 6 carduri -->
+      <div class="services-grid">
+
+        <!-- 1. Asigurări Auto -->
+        <article class="service-card" data-animate data-delay="0">
+          <div class="service-card-img">
+            <img src="assets/images/auto.jpg" alt="Asigurări Auto" onerror="this.style.display='none';" />
+            <div class="service-card-img-placeholder auto" aria-hidden="true"></div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <i data-lucide="car"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Asigurări Auto</h3>
+            <p class="service-card-desc">
+              RCA, CASCO și asistență rutieră. Cele mai bune tarife de pe piață, comparate instant de la toți asiguratorii.
+            </p>
+          </div>
+        </article>
+
+        <!-- 2. Asigurări Imobiliare -->
+        <article class="service-card" data-animate data-delay="100">
+          <div class="service-card-img">
+            <img src="assets/images/home.jpg" alt="Asigurări Imobiliare" onerror="this.style.display='none';" />
+            <div class="service-card-img-placeholder home" aria-hidden="true"></div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <i data-lucide="home"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Asigurări Imobiliare</h3>
+            <p class="service-card-desc">
+              Protejează-ți locuința cu asigurări obligatorii PAD și facultative pentru casă și apartament.
+            </p>
+          </div>
+        </article>
+
+        <!-- 3. Asigurări de Sănătate -->
+        <article class="service-card" data-animate data-delay="200">
+          <div class="service-card-img">
+            <img src="assets/images/health.jpg" alt="Asigurări de Sănătate" onerror="this.style.display='none';" />
+            <div class="service-card-img-placeholder health" aria-hidden="true"></div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <i data-lucide="heart-pulse"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Asigurări de Sănătate</h3>
+            <p class="service-card-desc">
+              Asigurări medicale private pentru tine și familia ta. Acces la cele mai bune clinici și spitale.
+            </p>
+          </div>
+        </article>
+
+        <!-- 4. Asigurări de Viață -->
+        <article class="service-card" data-animate data-delay="300">
+          <div class="service-card-img">
+            <img src="assets/images/life.jpg" alt="Asigurări de Viață" onerror="this.style.display='none';" />
+            <div class="service-card-img-placeholder life" aria-hidden="true"></div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <i data-lucide="users"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Asigurări de Viață</h3>
+            <p class="service-card-desc">
+              Protecție financiară pentru familie în situații neprevăzute. Investiții inteligente pe termen lung.
+            </p>
+          </div>
+        </article>
+
+        <!-- 5. Asigurări Business -->
+        <article class="service-card" data-animate data-delay="400">
+          <div class="service-card-img">
+            <img src="assets/images/business.jpg" alt="Asigurări Business" onerror="this.style.display='none';" />
+            <div class="service-card-img-placeholder business" aria-hidden="true"></div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <i data-lucide="briefcase"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Asigurări Business</h3>
+            <p class="service-card-desc">
+              Soluții complete pentru companii: proprietăți, angajați, răspundere civilă profesională.
+            </p>
+          </div>
+        </article>
+
+        <!-- 6. Asigurări de Călătorie -->
+        <article class="service-card" data-animate data-delay="500">
+          <div class="service-card-img">
+            <img src="assets/images/travel.jpg" alt="Asigurări de Călătorie" onerror="this.style.display='none';" />
+            <div class="service-card-img-placeholder travel" aria-hidden="true"></div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <i data-lucide="plane"></i>
+            </div>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Asigurări de Călătorie</h3>
+            <p class="service-card-desc">
+              Călătorește în siguranță oriunde în lume. Acoperire medicală, bagaje și anulare călătorie.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       PARTENERI — #parteneri
+  ═══════════════════════════════════════════════════════ -->
+  <section id="parteneri" aria-label="Parteneri asiguratori">
+    <div class="container">
+
+      <div class="partners-header" data-animate>
+        <span class="section-label">Parteneri de Încredere</span>
+      </div>
+
+      <div class="partners-list" role="list" aria-label="Lista partenerilor asiguratori">
+        <div class="partner-badge" role="listitem"><span>Allianz</span></div>
+        <div class="partner-badge" role="listitem"><span>Generali</span></div>
+        <div class="partner-badge" role="listitem"><span>Groupama</span></div>
+        <div class="partner-badge" role="listitem"><span>Euroins</span></div>
+        <div class="partner-badge" role="listitem"><span>City Insurance</span></div>
+        <div class="partner-badge" role="listitem"><span>Omniasig</span></div>
+        <div class="partner-badge" role="listitem"><span>Uniqa</span></div>
+        <div class="partner-badge" role="listitem"><span>NN Asigurări</span></div>
+        <div class="partner-badge" role="listitem"><span>Grawe</span></div>
+        <div class="partner-badge" role="listitem"><span>Asirom</span></div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       DESPRE NOI — #despre
+  ═══════════════════════════════════════════════════════ -->
+  <section id="despre" class="section-padding" aria-label="Despre Site-ul lui Ionuț">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Coloana stânga — text + avantaje -->
+        <div class="about-left" data-animate="fade-left">
+          <span class="section-label">Despre Noi</span>
+          <h2 class="about-title">
+            De ce să alegi<br />
+            <span class="about-accent">Site-ul lui Ionuț?</span>
+          </h2>
+          <p class="about-desc">
+            Cu o experiență de peste 15 ani pe piața asigurărilor din România,
+            suntem partenerul tău de încredere pentru toate tipurile de asigurări.
+            Lucrăm cu cei mai importanți asiguratori pentru a-ți oferi cele mai bune soluții.
+          </p>
+
+          <div class="about-advantages">
+            <div class="advantage-item">
+              <i data-lucide="check-circle"></i>
+              <span>Comparăm ofertele a peste 20 de asiguratori</span>
+            </div>
+            <div class="advantage-item">
+              <i data-lucide="check-circle"></i>
+              <span>Prețuri competitive garantate</span>
+            </div>
+            <div class="advantage-item">
+              <i data-lucide="check-circle"></i>
+              <span>Emitere polițe online, rapid și sigur</span>
+            </div>
+            <div class="advantage-item">
+              <i data-lucide="check-circle"></i>
+              <span>Asistență completă la dosare de daune</span>
+            </div>
+            <div class="advantage-item">
+              <i data-lucide="check-circle"></i>
+              <span>Experiență de peste 15 ani în domeniu</span>
+            </div>
+            <div class="advantage-item">
+              <i data-lucide="check-circle"></i>
+              <span>Soluții personalizate pentru fiecare client</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coloana dreapta — feature cards -->
+        <div class="about-right" data-animate="fade-right">
+
+          <div class="feature-card" data-animate data-delay="0">
+            <div class="feature-icon"><i data-lucide="award"></i></div>
+            <div class="feature-card-body">
+              <h3 class="feature-card-title">Broker Autorizat ASF</h3>
+              <p class="feature-card-desc">Suntem autorizați de Autoritatea de Supraveghere Financiară din România.</p>
+            </div>
+          </div>
+
+          <div class="feature-card" data-animate data-delay="100">
+            <div class="feature-icon"><i data-lucide="handshake"></i></div>
+            <div class="feature-card-body">
+              <h3 class="feature-card-title">Consultanță Gratuită</h3>
+              <p class="feature-card-desc">Analizăm nevoile tale și îți recomandăm cele mai potrivite soluții.</p>
+            </div>
+          </div>
+
+          <div class="feature-card" data-animate data-delay="200">
+            <div class="feature-icon"><i data-lucide="clock"></i></div>
+            <div class="feature-card-body">
+              <h3 class="feature-card-title">Asistență Non-Stop</h3>
+              <p class="feature-card-desc">Suntem alături de tine 24/7 în caz de daune sau urgențe.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       CONTACT — #contact
+  ═══════════════════════════════════════════════════════ -->
+  <section id="contact" class="section-padding" aria-label="Contact și ofertă">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="contact-header" data-animate>
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Ia Legătura cu Noi</h2>
+        <p class="section-desc" style="margin-top:.75rem;">
+          Suntem aici să te ajutăm. Contactează-ne pentru o consultanță gratuită
+          sau pentru orice întrebare legată de asigurări.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info Cards + Hartă (stânga) -->
+        <div class="contact-info-col" data-animate="fade-left">
+          <div class="contact-info-list">
+
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i data-lucide="map-pin"></i></div>
+              <div>
+                <p class="contact-info-label">Adresă</p>
+                <p class="contact-info-value">Str. Victoriei nr. 45, Sector 1</p>
+                <p class="contact-info-detail">București, România</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i data-lucide="phone"></i></div>
+              <div>
+                <p class="contact-info-label">Telefon</p>
+                <p class="contact-info-value">+40 721 234 567</p>
+                <p class="contact-info-detail">+40 31 123 4567</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i data-lucide="mail"></i></div>
+              <div>
+                <p class="contact-info-label">Email</p>
+                <p class="contact-info-value">office@asigurapro.ro</p>
+                <p class="contact-info-detail">suport@asigurapro.ro</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><i data-lucide="clock"></i></div>
+              <div>
+                <p class="contact-info-label">Program</p>
+                <p class="contact-info-value">Luni - Vineri: 09:00 - 18:00</p>
+                <p class="contact-info-detail">Sâmbătă: 10:00 - 14:00</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Hartă OpenStreetMap -->
+          <div class="contact-map">
+            <iframe
+              title="Locație Site-ul lui Ionuț — Str. Victoriei nr. 45, București"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=26.08%2C44.43%2C26.12%2C44.45&layer=mapnik"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Formular (dreapta) -->
+        <div class="contact-form-col" data-animate="fade-right">
+          <div class="contact-form-card">
+            <h3 class="contact-form-title">Solicită o Ofertă</h3>
+            <p class="contact-form-subtitle">Completează formularul și te vom contacta în cel mai scurt timp.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="field-name">Nume Complet</label>
+                  <input type="text" id="field-name" name="name" placeholder="Ion Popescu" autocomplete="name" />
+                  <span class="field-error" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="field-phone">Telefon</label>
+                  <input type="tel" id="field-phone" name="phone" placeholder="+40 7XX XXX XXX" autocomplete="tel" />
+                  <span class="field-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="field-email">Email</label>
+                <input type="email" id="field-email" name="email" placeholder="email@exemplu.ro" autocomplete="email" />
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="field-type">Tip Asigurare</label>
+                <select id="field-type" name="type">
+                  <option value="">Selectează tipul de asigurare</option>
+                  <option value="auto">Asigurare Auto (RCA / CASCO)</option>
+                  <option value="imobiliara">Asigurare Imobiliară</option>
+                  <option value="sanatate">Asigurare de Sănătate</option>
+                  <option value="viata">Asigurare de Viață</option>
+                  <option value="business">Asigurare Business</option>
+                  <option value="calatorie">Asigurare de Călătorie</option>
+                  <option value="alta">Alt tip</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="field-message">Mesaj</label>
+                <textarea id="field-message" name="message" placeholder="Descrie pe scurt ce tip de asigurare cauți..."></textarea>
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="form-submit">
+                <i data-lucide="send"></i>
+                Trimite Mesajul
+              </button>
+            </form>
+
+            <!-- Mesaj de succes (ascuns inițial) -->
+            <div id="form-success" class="form-success" role="alert" aria-live="polite">
+              <i data-lucide="check-circle"></i>
+              <h4>Mesaj trimis cu succes!</h4>
+              <p>Îți mulțumim! Te vom contacta în cel mai scurt timp pentru oferta personalizată.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-col-brand">
+          <a class="footer-brand-logo" data-scroll-to="#acasa" href="#acasa" aria-label="Site-ul lui Ionuț — Înapoi la început">
+            <div class="footer-brand-icon">
+              <i data-lucide="shield"></i>
+            </div>
+            <span class="footer-brand-name">Site-ul lui Ionuț</span>
+          </a>
+          <p class="footer-brand-desc">
+            Broker de asigurări autorizat ASF.
+            Oferim soluții complete de asigurare adaptate nevoilor tale.
+          </p>
+        </div>
+
+        <!-- Navigare -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Navigare</h4>
+          <nav class="footer-links" aria-label="Footer navigare">
+            <button class="footer-link" data-scroll-to="#acasa">Acasă</button>
+            <button class="footer-link" data-scroll-to="#servicii">Servicii</button>
+            <button class="footer-link" data-scroll-to="#despre">Despre Noi</button>
+            <button class="footer-link" data-scroll-to="#contact">Contact</button>
+          </nav>
+        </div>
+
+        <!-- Servicii -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Servicii</h4>
+          <div class="footer-links" role="list">
+            <span class="footer-link" role="listitem">Asigurări Auto</span>
+            <span class="footer-link" role="listitem">Asigurări Imobiliare</span>
+            <span class="footer-link" role="listitem">Asigurări de Sănătate</span>
+            <span class="footer-link" role="listitem">Asigurări de Viață</span>
+            <span class="footer-link" role="listitem">Asigurări Business</span>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Contact</h4>
+          <div class="footer-contact-items">
+            <div class="footer-contact-item">
+              <i data-lucide="phone"></i>
+              <span>+40 721 234 567</span>
+            </div>
+            <div class="footer-contact-item">
+              <i data-lucide="mail"></i>
+              <span>office@asigurapro.ro</span>
+            </div>
+            <div class="footer-contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>Str. Victoriei nr. 45, București</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Site-ul lui Ionuț. Toate drepturile rezervate.</p>
+        <div class="footer-legal">
+          <a href="#">Politica de Confidențialitate</a>
+          <a href="#">Termeni și Condiții</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ── JavaScript (defer) ──────────────────────────────── -->
+  <script src="js/global.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/contact.js" defer></script>
+
+</body>
+</html>

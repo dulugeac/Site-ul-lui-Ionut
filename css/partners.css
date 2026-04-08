@@ -1,0 +1,65 @@
+/* ============================================================
+   partners.css — Secțiunea Parteneri Asiguratori
+   Site-ul lui Ionuț · Broker de Asigurări
+   ============================================================ */
+
+#parteneri {
+  background-color: hsl(210, 15%, 95%);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 4rem 0;
+}
+
+/* ── Header ───────────────────────────────────────────────── */
+.partners-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.partners-header .section-label {
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+}
+
+/* ── Flex wrap parteneri ──────────────────────────────────── */
+.partners-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1rem;
+}
+
+@media (min-width: 640px) {
+  .partners-list { gap: 1rem 1.5rem; }
+}
+
+/* ── Card partener ────────────────────────────────────────── */
+.partner-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.625rem 1.25rem;
+  border-radius: calc(var(--radius) * 1.25);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-fast), transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.partner-badge:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.partner-badge span {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.partner-badge:hover span {
+  color: var(--primary);
+}
