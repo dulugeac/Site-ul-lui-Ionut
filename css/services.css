@@ -66,6 +66,8 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  position: relative;
+  z-index: 1;
   transition: transform 0.7s ease;
 }
 
@@ -80,6 +82,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  z-index: -1;
 }
 
 .service-card-img-placeholder.auto     { background: linear-gradient(135deg, hsl(220,50%,35%), hsl(220,50%,50%)); }
@@ -125,6 +128,8 @@
   line-height: 1.15;
   margin-bottom: 0.5rem;
   transition: color var(--transition-fast);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 
 .service-card:hover .service-card-title {
@@ -136,4 +141,61 @@
   font-size: 0.875rem;
   color: var(--muted-foreground);
   line-height: 1.7;
+}
+
+/* ── Featured card ────────────────────────────────────────── */
+.service-card--featured {
+  border: 1px solid rgba(var(--accent-rgb, 26, 82, 186), 0.25);
+}
+
+.service-card--featured:hover {
+  box-shadow: 0 12px 40px rgba(var(--accent-rgb, 26, 82, 186), 0.18);
+  transform: translateY(-6px);
+}
+
+/* ── Placeholder gradients noi ────────────────────────────── */
+.service-card-img-placeholder.rca   { background: linear-gradient(135deg, hsl(220, 60%, 22%), hsl(220, 55%, 38%)); }
+.service-card-img-placeholder.casco { background: linear-gradient(135deg, hsl(215, 25%, 28%), hsl(215, 30%, 44%)); }
+
+/* ── Badge "Cel mai solicitat" ────────────────────────────── */
+.service-card-badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background-color: var(--accent);
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  z-index: 3;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* ── CTA button ───────────────────────────────────────────── */
+.service-card-cta {
+  display: inline-block;
+  margin-top: 1.125rem;
+  padding: 0.5rem 1.375rem;
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--accent);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.service-card-cta:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+/* ── 3 coloane forțate de la 768px ───────────────────────── */
+@media (min-width: 768px) {
+  .services-grid { grid-template-columns: repeat(3, 1fr); }
 }

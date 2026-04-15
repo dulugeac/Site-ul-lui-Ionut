@@ -211,3 +211,117 @@
   color: rgba(255,255,255,0.55);
   line-height: 1.2;
 }
+
+/* ── Hero Layout ──────────────────────────────────────────── */
+.hero-content-inner {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-right {
+  flex: 0 0 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .hero-content-inner {
+    flex-direction: column;
+  }
+  .hero-right {
+    width: 100%;
+    flex: none;
+  }
+}
+
+/* ── Hero Damage Card ─────────────────────────────────────── */
+.hero-damage-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+  padding: 2rem 2rem;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 1rem;
+}
+
+.hero-damage-card > svg {
+  width: 22px;
+  height: 22px;
+  stroke: var(--accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.hero-damage-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.375rem;
+}
+
+.hero-damage-card p {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.7;
+}
+
+.hero-damage-cta {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.45rem 1rem;
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.hero-damage-cta:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: #fff;
+}
+
+/* ── Animatii Hero Damage Card ────────────────────────────── */
+@keyframes heroCardIn {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes cardPulseShake {
+  0%   { transform: scale(1)    translateX(0); }
+  2%   { transform: scale(1.03) translateX(-4px); }
+  4%   { transform: scale(1.03) translateX(4px); }
+  6%   { transform: scale(1.03) translateX(-4px); }
+  8%   { transform: scale(1.03) translateX(4px); }
+  10%  { transform: scale(1)    translateX(0); }
+  100% { transform: scale(1)    translateX(0); }
+}
+
+.hero-damage-card {
+  opacity: 0;
+  animation:
+    heroCardIn      0.7s ease 0.4s  forwards,
+    cardPulseShake  5s   ease 5.5s  infinite;
+}
