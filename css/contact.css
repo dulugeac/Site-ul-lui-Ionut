@@ -1,6 +1,6 @@
 /* ============================================================
    contact.css — Secțiunea Contact (info cards + formular + map)
-   Site-ul lui Ionuț · Broker de Asigurări
+   BrokerAsig · Broker de Asigurări
    ============================================================ */
 
 #contact {
@@ -92,22 +92,6 @@
   font-size: 0.8125rem;
   color: var(--muted-foreground);
   line-height: 1.4;
-}
-
-/* ── Map ──────────────────────────────────────────────────── */
-.contact-map {
-  border-radius: calc(var(--radius) * 1.5);
-  overflow: hidden;
-  border: 1px solid var(--border);
-  height: 192px;
-  margin-top: 0.25rem;
-}
-
-.contact-map iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
 }
 
 /* ── Contact Form (dreapta) ───────────────────────────────── */

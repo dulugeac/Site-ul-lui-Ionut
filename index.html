@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Site-ul lui Ionuț — Broker de asigurări autorizat ASF. Asigurări auto, imobiliare, sănătate, viață, business și călătorie. Peste 15 ani experiență în România." />
-  <title>Site-ul lui Ionuț — Broker de Asigurări</title>
+  <meta name="description" content="BrokerAsig — Broker de asigurări autorizat ASF. Asigurări auto, imobiliare, sănătate, viață, business și călătorie. Peste 15 ani experiență în România." />
+  <title>BrokerAsig — Broker de Asigurări</title>
 
   <!-- ── CSS ─────────────────────────────────────────────── -->
   <link rel="stylesheet" href="css/global.css" />
   <link rel="stylesheet" href="css/navbar.css" />
   <link rel="stylesheet" href="css/index.css" />
   <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/daune.css" />
   <link rel="stylesheet" href="css/partners.css" />
   <link rel="stylesheet" href="css/about.css" />
   <link rel="stylesheet" href="css/contact.css" />
@@ -29,12 +30,12 @@
       <div class="nav-inner">
 
         <!-- Logo -->
-        <a class="nav-logo" data-scroll-to="#acasa" href="#acasa" aria-label="Site-ul lui Ionuț — Pagina principală">
+        <a class="nav-logo" data-scroll-to="#acasa" href="#acasa" aria-label="BrokerAsig — Pagina principală">
           <div class="nav-logo-icon">
             <i data-lucide="shield"></i>
           </div>
           <div class="nav-logo-text">
-            <span class="nav-logo-name">Site-ul lui Ionuț</span>
+            <span class="nav-logo-name">BrokerAsig</span>
             <span class="nav-logo-tagline">Broker de Asigurări</span>
           </div>
         </a>
@@ -44,6 +45,7 @@
           <button class="nav-link" data-scroll-to="#acasa" role="listitem">Acasă</button>
           <button class="nav-link" data-scroll-to="#servicii" role="listitem">Servicii</button>
           <button class="nav-link" data-scroll-to="#despre" role="listitem">Despre Noi</button>
+          <button class="nav-link" data-scroll-to="#daune" role="listitem">Daune</button>
           <button class="nav-link" data-scroll-to="#contact" role="listitem">Contact</button>
           <button class="nav-cta" data-scroll-to="#contact" aria-label="Solicită o ofertă">
             <i data-lucide="phone"></i>
@@ -65,6 +67,7 @@
         <button class="mobile-nav-link" data-scroll-to="#acasa">Acasă</button>
         <button class="mobile-nav-link" data-scroll-to="#servicii">Servicii</button>
         <button class="mobile-nav-link" data-scroll-to="#despre">Despre Noi</button>
+        <button class="mobile-nav-link" data-scroll-to="#daune">Daune</button>
         <button class="mobile-nav-link" data-scroll-to="#contact">Contact</button>
         <button class="btn-primary mobile-cta" data-scroll-to="#contact">
           <i data-lucide="phone"></i>
@@ -84,7 +87,7 @@
     <div class="hero-bg">
       <img
         src="assets/images/hero.jpg"
-        alt="Sediul Site-ul lui Ionuț — Broker de Asigurări"
+        alt="Sediul BrokerAsig — Broker de Asigurări"
         onerror="this.parentElement.classList.add('hero-bg-fallback'); this.style.display='none';"
       />
       <div class="hero-overlay-h"></div>
@@ -164,8 +167,8 @@
               <i data-lucide="alert-circle"></i>
               <div>
                 <h3>Oferta de despagubire prea mica?</h3>
-                <p>Te reprezentam in fata asiguratorului si negociem despagubirea corecta pentru reparatia in regie proprie.</p>
-                <button class="hero-damage-cta" data-scroll-to="#contact">Vorbeste cu un specialist</button>
+                <p>„Dacă ai primit mai puțin decât costul real al reparației, îți analizăm dosarul gratuit."</p>
+                <button class="hero-damage-cta" data-scroll-to="#daune">Verificare gratuită dosar →</button>
               </div>
             </div>
 
@@ -256,6 +259,81 @@
 
 
   <!-- ══════════════════════════════════════════════════════
+       DAUNE — #daune
+  ═══════════════════════════════════════════════════════ -->
+  <section id="daune" class="section-padding daune-section" aria-label="Sprijin dosare daune">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="daune-header" data-animate>
+        <span class="section-label">Sprijin Dosare Daune</span>
+        <h2 class="section-title">Ai primit despăgubire prea mică? Te ajutăm să o recuperezi corect.</h2>
+        <p class="section-desc" style="margin-top:.75rem;">
+          Dacă ai făcut reparația în regie proprie și asiguratorul ți-a plătit mai puțin decât costul real,
+          îți analizăm dosarul și îți spunem dacă poți obține diferența.
+        </p>
+      </div>
+
+      <!-- Grid 3 carduri proces -->
+      <div class="daune-grid">
+
+        <div class="daune-card" data-animate data-delay="0">
+          <div class="daune-card-icon">
+            <i data-lucide="check-circle"></i>
+          </div>
+          <h3 class="daune-card-title">Analiză inițială gratuită</h3>
+          <p class="daune-card-desc">Verificăm dosarul tău fără niciun cost.</p>
+        </div>
+
+        <div class="daune-card" data-animate data-delay="100">
+          <div class="daune-card-icon">
+            <i data-lucide="shield-off"></i>
+          </div>
+          <h3 class="daune-card-title">Nu plătești dacă nu câștigi</h3>
+          <p class="daune-card-desc">Comisionul nostru se aplică doar dacă obții bani în plus față de oferta inițială.</p>
+        </div>
+
+        <div class="daune-card" data-animate data-delay="200">
+          <div class="daune-card-icon">
+            <i data-lucide="briefcase"></i>
+          </div>
+          <h3 class="daune-card-title">Ne ocupăm noi de tot procesul</h3>
+          <p class="daune-card-desc">Gestionăm comunicarea cu asiguratorul, documentele și negocierea în locul tău.</p>
+        </div>
+
+      </div>
+
+      <!-- CTA centrat -->
+      <div class="daune-cta-wrap" data-animate data-delay="300">
+        <button class="btn-primary" data-scroll-to="#contact">
+          <i data-lucide="file-search"></i>
+          Verificare gratuită dosar
+        </button>
+      </div>
+
+      <!-- Testimonial / rezultat demonstrat -->
+      <div class="daune-testimonial" data-animate data-delay="400">
+        <div class="daune-testimonial-inner">
+          <div class="daune-quote-icon">
+            <i data-lucide="quote"></i>
+          </div>
+          <blockquote class="daune-testimonial-text">
+            „Am primit 3.200 lei de la asigurator după ce am reparat mașina în regie proprie.
+            Brokerul a analizat dosarul și a recuperat încă 1.800 lei."
+          </blockquote>
+          <p class="daune-testimonial-author">Client – daună auto, București</p>
+          <div class="daune-result-badge">
+            <i data-lucide="trending-up"></i>
+            Diferență recuperată: +1.800 lei (+56%)
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
        PARTENERI — #parteneri
   ═══════════════════════════════════════════════════════ -->
   <section id="parteneri" aria-label="Parteneri asiguratori">
@@ -283,7 +361,7 @@
   <!-- ══════════════════════════════════════════════════════
        DESPRE NOI — #despre
   ═══════════════════════════════════════════════════════ -->
-  <section id="despre" class="section-padding" aria-label="Despre Site-ul lui Ionuț">
+  <section id="despre" class="section-padding" aria-label="Despre BrokerAsig">
     <div class="container">
       <div class="about-grid">
 
@@ -292,7 +370,7 @@
           <span class="section-label">Despre Noi</span>
           <h2 class="about-title">
             De ce să alegi<br />
-            <span class="about-accent">Site-ul lui Ionuț?</span>
+            <span class="about-accent">BrokerAsig?</span>
           </h2>
           <p class="about-desc">
             Cu o experiență de peste 15 ani pe piața asigurărilor din România,
@@ -428,16 +506,6 @@
             </div>
 
           </div>
-
-          <!-- Hartă OpenStreetMap -->
-          <div class="contact-map">
-            <iframe
-              title="Locație Site-ul lui Ionuț — Str. Victoriei nr. 45, București"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=26.08%2C44.43%2C26.12%2C44.45&layer=mapnik"
-              loading="lazy"
-              allowfullscreen
-            ></iframe>
-          </div>
         </div>
 
         <!-- Formular (dreapta) -->
@@ -516,11 +584,11 @@
 
         <!-- Brand -->
         <div class="footer-col-brand">
-          <a class="footer-brand-logo" data-scroll-to="#acasa" href="#acasa" aria-label="Site-ul lui Ionuț — Înapoi la început">
+          <a class="footer-brand-logo" data-scroll-to="#acasa" href="#acasa" aria-label="BrokerAsig — Înapoi la început">
             <div class="footer-brand-icon">
               <i data-lucide="shield"></i>
             </div>
-            <span class="footer-brand-name">Site-ul lui Ionuț</span>
+            <span class="footer-brand-name">BrokerAsig</span>
           </a>
           <p class="footer-brand-desc">
             Broker de asigurări autorizat ASF.
@@ -574,7 +642,7 @@
 
       <!-- Footer Bottom -->
       <div class="footer-bottom">
-        <p class="footer-copy">© 2026 Site-ul lui Ionuț. Toate drepturile rezervate.</p>
+        <p class="footer-copy">© 2026 BrokerAsig. Toate drepturile rezervate.</p>
         <div class="footer-legal">
           <a href="#">Politica de Confidențialitate</a>
           <a href="#">Termeni și Condiții</a>

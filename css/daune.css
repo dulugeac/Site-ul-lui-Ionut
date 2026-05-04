@@ -1,0 +1,155 @@
+/* ============================================================
+   daune.css — Secțiunea #daune (Sprijin Dosare Daune)
+   BrokerAsig · Broker de Asigurări
+   ============================================================ */
+
+/* ── Fundal diferențiat față de secțiunile adiacente ───────── */
+.daune-section {
+  background-color: hsl(220, 22%, 96%);
+}
+
+/* ── Header ─────────────────────────────────────────────────── */
+.daune-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 3rem;
+}
+
+/* ── Grid 3 carduri ─────────────────────────────────────────── */
+.daune-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.daune-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-normal), transform var(--transition-normal);
+}
+
+.daune-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.daune-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: hsl(220, 60%, 20%, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.25rem;
+  color: var(--primary);
+}
+
+.daune-card-icon svg {
+  width: 24px;
+  height: 24px;
+  stroke-width: 1.75;
+}
+
+.daune-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 0.6rem;
+}
+
+.daune-card-desc {
+  font-size: 0.9rem;
+  color: var(--muted-foreground);
+  line-height: 1.6;
+}
+
+/* ── CTA centrat ─────────────────────────────────────────────── */
+.daune-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+/* ── Testimonial ─────────────────────────────────────────────── */
+.daune-testimonial {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.daune-testimonial-inner {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 2rem 2rem 1.75rem;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+}
+
+.daune-quote-icon {
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.daune-quote-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.5;
+}
+
+.daune-testimonial-text {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--foreground);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.daune-testimonial-author {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--muted-foreground);
+  margin-bottom: 1.25rem;
+}
+
+.daune-result-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: hsl(142, 60%, 94%);
+  color: hsl(142, 55%, 28%);
+  border: 1px solid hsl(142, 40%, 80%);
+  border-radius: 2rem;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.daune-result-badge svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 2;
+}
+
+/* ── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .daune-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .daune-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+}
